@@ -124,7 +124,7 @@ o     >> Learn how to make a cheese cake
 ```
 
 ### Undo
-Revert the action of the most recently used command (add, delete or update) using `undo`.
+Revert the action of the most recently used command (`add`, `delete` or `update`) using `undo`.
 
 ```
 < add meeting with boss at 10pm
