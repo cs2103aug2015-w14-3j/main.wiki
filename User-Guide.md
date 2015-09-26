@@ -1,4 +1,3 @@
-# User Guide
 ## Quick Start
 1. Install JDK 8u60 or later: You can get the latest Java [here][java_dl].
 2. Download TaskBuddy: You can get the latest release [here][release_dl].
