@@ -4,7 +4,7 @@
 3. Launch TaskBuddy: Simply double click on TaskBuddy.jar file to start TaskBuddy.
 4. TaskBuddy is ready! Try out these commands:
 	5. `add <task name>` - Add your first task e.g. `add build flux capacitor`.
-	6. `ls` - List out all the tasks you have added.
+	6. `list` - List out all the tasks you have added.
 
 Learn more features and commands at Features details below. 
 
