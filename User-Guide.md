@@ -1,6 +1,6 @@
 ## Quick Start
 1. Install JDK 8u60 or later: You can get the latest Java [here][java_dl].
-2. Download TaskBuddy: You can get the latest release [here][release_dl].
+2. Download TaskBuddy: You can get the latest release [here][release_dl]. (Not ready yet)
 3. Launch TaskBuddy: Simply double click on TaskBuddy.jar file to start TaskBuddy.
 4. TaskBuddy is ready! Try out these commands:
 	5. `add <task name>` - Add your first task e.g. `add build flux capacitor`.
@@ -176,4 +176,4 @@ Help and manual can be brought up using `help`
 ```
 
 [java_dl]: https://www.java.com/download "Java download"
-[release_dl]: https://github.com/cs2103aug2015-w14-3j/main/release "Github Release"
+[release_dl]: https://github.com/cs2103aug2015-w14-3j/TaskBuddy/release "Github Release"
